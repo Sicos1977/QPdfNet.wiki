@@ -4,7 +4,7 @@ https://qpdf.readthedocs.io/en/stable/
 
 After that open the file `qpdfjob-c.cc` and add the method that is show below
 
-```
+```c++
 int
 qpdfjob_run_from_json_with_result(char const* json, char const** cout_result, char const** cerr_result)
 {
