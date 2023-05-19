@@ -25,3 +25,16 @@ qpdfjob_run_from_json_with_result(char const* json, char const** cout_result, ch
     *cerr_result = QUtil::copy_string(cerr.str());
     return result;
 }```
+
+Also open the file `qpdfjob-c.h` and add this to it
+
+```c++
+/* A method that outputs out and err as a string instead of writing it
+* to the console so that it can be captured and used from another
+* language like C#
+*/
+QPDF_DLL
+int qpdfjob_run_from_json_with_result(char const* json, char const** cout_result, char const** cerr_result);
+```
+
+After this compile qpdf in x64 release mode and after compiling get the file `qpdf29.dll`
